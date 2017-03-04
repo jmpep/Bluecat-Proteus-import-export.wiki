@@ -46,8 +46,8 @@ DEL_SUBNET,LIST_DEVICE_WITHOUT_IP,LISTTAGS
 
 # Examples
 Before to use I added some new fields and device'types like 
-*in IP4Network : 'description,vlan'
-*in IP4Address : 'description,virtual'
-*in Tags : 'description,usedby,last-seen,alternative-name'
-*in device'types: 'printer,PC'
+* in IP4Network : 'description,vlan'
+* in IP4Address : 'description,virtual'
+* in Tags : 'description,usedby,last-seen,alternative-name'
+* in device'types: 'printer,PC'
 Look at the csv example of IPAM-import_export.csv
